@@ -2,20 +2,20 @@
   "año_actual": "2026",
   "annonces": [
     {
-      "fecha": "8 novembre 2026",
-      "imagen": "/images/admin-uploads/_26-11-08.png"
-    },
-    {
-      "fecha": "15 novembre 2026",
-      "imagen": "/images/admin-uploads/_26-11-08.png"
-    },
-    {
-      "fecha": "22 novembre 2026",
-      "imagen": "/images/admin-uploads/_26-11-22.png"
-    },
-    {
       "fecha": "29 novembre 2026",
       "imagen": "/images/admin-uploads/26-11-29.png"
+    },
+    {
+      "fecha": "6 décembre 2026",
+      "imagen": "/images/admin-uploads/26-12-06.png"
+    },
+    {
+      "fecha": "13 décembre 2026",
+      "imagen": "/images/admin-uploads/26-12-13.png"
+    },
+    {
+      "fecha": "Temps de Noël 2026",
+      "imagen": "/images/admin-uploads/noël-2026.png"
     }
   ]
 }
