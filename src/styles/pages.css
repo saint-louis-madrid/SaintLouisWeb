@@ -1700,3 +1700,9 @@
 .wa-small { font-size: .85rem; opacity: .8; line-height: 1.5; }
 
 .don-subscription p { margin: 0 0 1rem; font-size: 0.95rem; line-height: 1.5; }
+
+/* Planos de arquitecto (láminas apaisadas) */
+.plans-grid { grid-template-columns: repeat(3, 1fr); }
+.plans-grid .fresque-item { aspect-ratio: 4 / 3; background: #fff; }
+.plans-grid .fresque-item img { object-fit: contain; object-position: center; }
+@media (max-width: 768px) { .plans-grid { grid-template-columns: repeat(2, 1fr); } }
